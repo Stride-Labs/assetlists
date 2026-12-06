@@ -18,14 +18,14 @@
         {
           "token": {
             "denom": "uion",
-            "amount": "2507867993"
+            "amount": "2507857863"
           },
           "weight": "1073741824"
         },
         {
           "token": {
             "denom": "uosmo",
-            "amount": "3151057683229"
+            "amount": "3151060899520"
           },
           "weight": "4294967296"
         }
