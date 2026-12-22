@@ -31670,6 +31670,38 @@
         }
       ],
       "total_weight": "2147483648"
+    },
+    {
+      "@type": "/osmosis.gamm.v1beta1.Pool",
+      "address": "osmo1lrle6xmke4dzcnevw003j5hxz2h34w3w9r8awt5ep8fy6vaw8lmqnjh0r8",
+      "id": "1378",
+      "pool_params": {
+        "swap_fee": "0.003000000000000000",
+        "exit_fee": "0.000000000000000000",
+        "smooth_weight_change_params": null
+      },
+      "future_pool_governor": "24h",
+      "total_shares": {
+        "denom": "gamm/pool/1378",
+        "amount": "100000000000000000000"
+      },
+      "pool_assets": [
+        {
+          "token": {
+            "denom": "ibc/606E9E9C22C07FAEEA6A91E3D3A8C98D619307B2D7789105DE5707C96978D000",
+            "amount": "509997500"
+          },
+          "weight": "10737418240000"
+        },
+        {
+          "token": {
+            "denom": "uosmo",
+            "amount": "9804547"
+          },
+          "weight": "10737418240000"
+        }
+      ],
+      "total_weight": "21474836480000"
     }
   ],
   "pagination": {
