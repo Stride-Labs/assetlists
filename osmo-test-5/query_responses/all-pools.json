@@ -9907,14 +9907,14 @@
         {
           "token": {
             "denom": "ibc/DE6792CF9E521F6AD6E9A4BDF6225C9571A3B74ACC0A529F92BC5122A39D2E58",
-            "amount": "1633566"
+            "amount": "990486"
           },
           "weight": "536870912000000"
         },
         {
           "token": {
             "denom": "uosmo",
-            "amount": "61407"
+            "amount": "101276"
           },
           "weight": "536870912000000"
         }
@@ -31702,6 +31702,70 @@
         }
       ],
       "total_weight": "21474836480000"
+    },
+    {
+      "@type": "/osmosis.gamm.v1beta1.Pool",
+      "address": "osmo1ddr56787g0ztlwt037sxmjue096v6drmjxd34ka5yq0g62e0fevqmwk8qt",
+      "id": "1379",
+      "pool_params": {
+        "swap_fee": "0.010000000000000000",
+        "exit_fee": "0.000000000000000000",
+        "smooth_weight_change_params": null
+      },
+      "future_pool_governor": "24h",
+      "total_shares": {
+        "denom": "gamm/pool/1379",
+        "amount": "100000000000000000000"
+      },
+      "pool_assets": [
+        {
+          "token": {
+            "denom": "ibc/F06E54124626D70E99F9F62758AFE1CA4FB647B44A97FECD8D5717332A8199CC",
+            "amount": "10090696"
+          },
+          "weight": "1073741824"
+        },
+        {
+          "token": {
+            "denom": "uosmo",
+            "amount": "9912004"
+          },
+          "weight": "1073741824"
+        }
+      ],
+      "total_weight": "2147483648"
+    },
+    {
+      "@type": "/osmosis.gamm.v1beta1.Pool",
+      "address": "osmo1yznu32e0l8p6mjgr9wcfgjxc8zxlqu76et40qcnjg70avlc52h3qjmrdhp",
+      "id": "1380",
+      "pool_params": {
+        "swap_fee": "0.010000000000000000",
+        "exit_fee": "0.000000000000000000",
+        "smooth_weight_change_params": null
+      },
+      "future_pool_governor": "24h",
+      "total_shares": {
+        "denom": "gamm/pool/1380",
+        "amount": "100000000000000000000"
+      },
+      "pool_assets": [
+        {
+          "token": {
+            "denom": "ibc/08510314D1A322829BD2DFA1B6A31F7989D5823AFAB795131FA97911B54EBA5E",
+            "amount": "213999"
+          },
+          "weight": "1073741824"
+        },
+        {
+          "token": {
+            "denom": "ibc/F06E54124626D70E99F9F62758AFE1CA4FB647B44A97FECD8D5717332A8199CC",
+            "amount": "11790"
+          },
+          "weight": "1073741824"
+        }
+      ],
+      "total_weight": "2147483648"
     }
   ],
   "pagination": {
