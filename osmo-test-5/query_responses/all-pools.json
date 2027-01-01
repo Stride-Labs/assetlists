@@ -31766,6 +31766,38 @@
         }
       ],
       "total_weight": "2147483648"
+    },
+    {
+      "@type": "/osmosis.gamm.v1beta1.Pool",
+      "address": "osmo1nvu4rmqajeq0a64806j4x5ddzz304s326pf887mxw92nq7khqkzsu4wt8s",
+      "id": "1381",
+      "pool_params": {
+        "swap_fee": "0.003000000000000000",
+        "exit_fee": "0.000000000000000000",
+        "smooth_weight_change_params": null
+      },
+      "future_pool_governor": "24h",
+      "total_shares": {
+        "denom": "gamm/pool/1381",
+        "amount": "100254050831927796647"
+      },
+      "pool_assets": [
+        {
+          "token": {
+            "denom": "factory/osmo1p0q4jjjuctp5gqeucxlpf84v60ccv3j5a8lk2m/TEST",
+            "amount": "98265209188572453500536325"
+          },
+          "weight": "1073741824"
+        },
+        {
+          "token": {
+            "denom": "factory/osmo1p0q4jjjuctp5gqeucxlpf84v60ccv3j5a8lk2m/TUSD",
+            "amount": "6907107249"
+          },
+          "weight": "1073741824"
+        }
+      ],
+      "total_weight": "2147483648"
     }
   ],
   "pagination": {
